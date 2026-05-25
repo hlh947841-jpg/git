@@ -1,7 +1,6 @@
 function dx = vehicle_dynamics(t, x, p, u)
 %% vehicle_dynamics.m — 14-DOF 车辆动力学主 ODE 函数
 % 调用所有子模块，组装29个状态导数 (21原始 + 8轮胎松弛)
-% 运动方程参考论文公式15-18 (纵向/横向/横摆/侧倾/俯仰)
 %
 % State vector x (29 states):
 %   x(1)=vx, x(2)=vy, x(3)=z, x(4)=vz
