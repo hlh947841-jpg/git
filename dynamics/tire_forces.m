@@ -1,7 +1,6 @@
 function [Fx, Fy] = tire_forces(alpha, kappa, Fz_mf, p)
 %% tire_forces.m — Magic Formula 轮胎力 + 摩擦椭圆联合工况修正
 % 先计算纯侧偏/纯纵滑的 MF 力，再用摩擦椭圆耦合
-% 注意: Fz参数使用动态轮胎垂向力，而非准静态载荷
 %
 % Input:
 %   alpha(4)   — 四轮侧偏角 [rad]
