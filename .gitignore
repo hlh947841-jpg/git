@@ -1,0 +1,13 @@
+# MATLAB 仿真结果数据文件（体积大，可重新生成）
+*.mat
+
+# Simulink 缓存
+slprj/
+
+# MATLAB 自动保存
+*.asv
+*.autosave
+
+# 操作系统
+Thumbs.db
+.DS_Store
