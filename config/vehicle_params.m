@@ -1,7 +1,7 @@
 function p = vehicle_params()
 %% vehicle_params.m — 14-DOF 车辆动力学模型参数初始化
 % 所有参数打包到结构体 p 中，在各模块间传递
-%
+%这是一个测试
 % 14自由度: 车身6DOF + 车轮垂向4DOF + 车轮旋转4DOF
 % 29状态: vx,vy,z,vz,φ,φ_dot,θ,θ_dot,ψ_dot, z_w(1:4),z_w_dot(1:4),ω_w(1:4), Fx_tire(1:4),Fy_tire(1:4)
 
